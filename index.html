@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BudgetBuddy - Personal Expense Tracker</title>
+  <link rel="stylesheet" href="Budget.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<div class="dashboard">
+
+  <nav class="sidebar">
+    <h2 class="logo">💰 BudgetBuddy</h2>
+    <ul>
+      <li class="active"><i class="fas fa-home"></i> Dashboard</li>
+      <li><i class="fas fa-th-list"></i> Categories</li>
+      <li><i class="fas fa-chart-bar"></i> Reports</li>
+      <li><i class="fas fa-cog"></i> Settings</li>
+    </ul>
+  </nav>
+
+
+  <main class="main-content">
+    
+    <header class="header">
+      <div class="balance-info">
+        <h2>Total Balance: <span class="highlight">$4,250</span></h2>
+      </div>
+      <div class="user-profile">
+        <img src="https://res.cloudinary.com/da7rwngae/image/upload/v1755160005/professional-male-avatar-profile-picture-employee-work_1322206-66590_w41fm1.jpg" alt="Profile pic" class="profile" />
+        <span>K. Karthik</span>
+      </div>
+    </header>
+
+    
+    <section class="overview-cards">
+      <article class="card income">
+        <h3>Total Balance</h3>
+        <p>$4,250</p>
+      </article>
+      <article class="card expense">
+        <h3>Total Spent</h3>
+        <p>$1,820</p>
+      </article>
+      <article class="card saving">
+        <h3>Savings %</h3>
+        <p>35%</p>
+      </article>
+      <article class="card category">
+        <h3>Top Category</h3>
+        <p>Food & Dining</p>
+      </article>
+    </section>
+
+    <section class="transactions">
+      <h2>Recent Transactions</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Category</th>
+            <th>Amount</th>
+            <th>Type</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Aug 10</td>
+            <td>Salary</td>
+            <td class="income">$3,000</td>
+            <td>Income</td>
+          </tr>
+          <tr>
+            <td>Aug 11</td>
+            <td>Groceries</td>
+            <td class="expense">-$150</td>
+            <td>Expense</td>
+          </tr>
+          <tr>
+            <td>Aug 12</td>
+            <td>Transport</td>
+            <td class="expense">-$30</td>
+            <td>Expense</td>
+          </tr>
+          <tr>
+            <td>Aug 13</td>
+            <td>Interest</td>
+            <td class="income">$50</td>
+            <td>Income</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    
+    <section class="spending-breakdown">
+      <h2>Spending Breakdown</h2>
+      <div class="bar-item">
+        <span>Food & Dining</span>
+        <div class="bar">
+          <div class="bar-fill expense" style="width:75%"></div>
+        </div>
+        <span class="percent">75%</span>
+      </div>
+      <div class="bar-item">
+        <span>Transport</span>
+        <div class="bar">
+          <div class="bar-fill expense" style="width:40%"></div>
+        </div>
+        <span class="percent">40%</span>
+      </div>
+      <div class="bar-item">
+        <span>Bills & Utilities</span>
+        <div class="bar">
+          <div class="bar-fill expense" style="width:55%"></div>
+        </div>
+        <span class="percent">55%</span>
+      </div>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>
